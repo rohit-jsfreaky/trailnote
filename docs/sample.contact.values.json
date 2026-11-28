@@ -1,0 +1,546 @@
+{
+  "version": 1,
+  "template": {
+    "module": "../templates/contact.tsx",
+    "id": "trailnote.Contact",
+    "version": "1.0.0",
+    "sha256": "67e50f4fc5021991e78d00729b7f39184b6cfec63ea8993a189cd2a2040c4b00"
+  },
+  "values": {
+    "route": "Ben Nevis Mountain Path",
+    "walker": "Priya Nair",
+    "contact": "Tom Nair (brother), 07700 900123",
+    "emergency": "Call 999 and ask for Police, then Mountain Rescue (Scottish Mountain Rescue's advice).",
+    "wearing": "Red waterproof jacket, grey trousers, black rucksack with a yellow cover",
+    "car": "Blue hatchback, plate AB12 CDE, Glen Nevis Visitor Centre car park",
+    "medical": "Allergic to penicillin. No other conditions.",
+    "gear": "Map and compass, head torch, spare layers, 2 litres of water, first aid kit, charged phone and power bank",
+    "notes": "Will text Tom from the summit if there's signal, and again when back at the car.",
+    "date": "2026-11-28",
+    "walkDate": "2027-05-15",
+    "start": "08:30",
+    "finish": "15:27",
+    "alarm": "17:27",
+    "lateNight": false,
+    "sunset": "21:28",
+    "duration": "6 h 57",
+    "pace": 1.3,
+    "outBack": true,
+    "distance": 15.1,
+    "ascent": 1391,
+    "descent": 1391,
+    "high": 1333,
+    "low": 16,
+    "startLat": 56.81008,
+    "startLon": -5.07651,
+    "checkpoints": [
+      {
+        "label": "Start",
+        "km": 0,
+        "ele": 18,
+        "at": "08:30"
+      },
+      {
+        "label": "2 km",
+        "km": 2,
+        "ele": 275,
+        "at": "09:36"
+      },
+      {
+        "label": "4 km",
+        "km": 4,
+        "ele": 648,
+        "at": "10:57"
+      },
+      {
+        "label": "6 km",
+        "km": 6,
+        "ele": 1057,
+        "at": "12:24"
+      },
+      {
+        "label": "Summit, turn back",
+        "km": 7.3,
+        "ele": 1333,
+        "at": "13:17"
+      },
+      {
+        "label": "8 km",
+        "km": 8,
+        "ele": 1289,
+        "at": "13:33"
+      },
+      {
+        "label": "10 km",
+        "km": 10,
+        "ele": 852,
+        "at": "14:05"
+      },
+      {
+        "label": "12 km",
+        "km": 12,
+        "ele": 553,
+        "at": "14:37"
+      },
+      {
+        "label": "14 km",
+        "km": 14,
+        "ele": 105,
+        "at": "15:09"
+      },
+      {
+        "label": "Back at the start",
+        "km": 15.1,
+        "ele": 18,
+        "at": "15:27"
+      }
+    ],
+    "profile": [
+      {
+        "km": 0,
+        "ele": 18
+      },
+      {
+        "km": 0.19,
+        "ele": 18
+      },
+      {
+        "km": 0.44,
+        "ele": 32
+      },
+      {
+        "km": 0.65,
+        "ele": 63
+      },
+      {
+        "km": 0.82,
+        "ele": 93
+      },
+      {
+        "km": 0.95,
+        "ele": 114
+      },
+      {
+        "km": 1.07,
+        "ele": 124
+      },
+      {
+        "km": 1.19,
+        "ele": 131
+      },
+      {
+        "km": 1.34,
+        "ele": 140
+      },
+      {
+        "km": 1.46,
+        "ele": 188
+      },
+      {
+        "km": 1.62,
+        "ele": 191
+      },
+      {
+        "km": 1.76,
+        "ele": 229
+      },
+      {
+        "km": 1.9,
+        "ele": 231
+      },
+      {
+        "km": 2.01,
+        "ele": 275
+      },
+      {
+        "km": 2.13,
+        "ele": 350
+      },
+      {
+        "km": 2.25,
+        "ele": 331
+      },
+      {
+        "km": 2.37,
+        "ele": 363
+      },
+      {
+        "km": 2.52,
+        "ele": 419
+      },
+      {
+        "km": 2.64,
+        "ele": 482
+      },
+      {
+        "km": 2.76,
+        "ele": 517
+      },
+      {
+        "km": 2.9,
+        "ele": 543
+      },
+      {
+        "km": 3.04,
+        "ele": 553
+      },
+      {
+        "km": 3.17,
+        "ele": 564
+      },
+      {
+        "km": 3.4,
+        "ele": 579
+      },
+      {
+        "km": 3.54,
+        "ele": 591
+      },
+      {
+        "km": 3.71,
+        "ele": 629
+      },
+      {
+        "km": 3.84,
+        "ele": 635
+      },
+      {
+        "km": 3.96,
+        "ele": 640
+      },
+      {
+        "km": 4.12,
+        "ele": 653
+      },
+      {
+        "km": 4.23,
+        "ele": 659
+      },
+      {
+        "km": 4.36,
+        "ele": 683
+      },
+      {
+        "km": 4.47,
+        "ele": 700
+      },
+      {
+        "km": 4.58,
+        "ele": 745
+      },
+      {
+        "km": 4.69,
+        "ele": 765
+      },
+      {
+        "km": 4.82,
+        "ele": 780
+      },
+      {
+        "km": 4.93,
+        "ele": 816
+      },
+      {
+        "km": 5.07,
+        "ele": 852
+      },
+      {
+        "km": 5.19,
+        "ele": 892
+      },
+      {
+        "km": 5.33,
+        "ele": 947
+      },
+      {
+        "km": 5.49,
+        "ele": 953
+      },
+      {
+        "km": 5.62,
+        "ele": 980
+      },
+      {
+        "km": 5.78,
+        "ele": 994
+      },
+      {
+        "km": 5.9,
+        "ele": 1035
+      },
+      {
+        "km": 6.02,
+        "ele": 1057
+      },
+      {
+        "km": 6.16,
+        "ele": 1089
+      },
+      {
+        "km": 6.3,
+        "ele": 1139
+      },
+      {
+        "km": 6.46,
+        "ele": 1168
+      },
+      {
+        "km": 6.58,
+        "ele": 1202
+      },
+      {
+        "km": 6.7,
+        "ele": 1215
+      },
+      {
+        "km": 6.83,
+        "ele": 1235
+      },
+      {
+        "km": 6.93,
+        "ele": 1248
+      },
+      {
+        "km": 7.07,
+        "ele": 1289
+      },
+      {
+        "km": 7.2,
+        "ele": 1309
+      },
+      {
+        "km": 7.33,
+        "ele": 1333
+      },
+      {
+        "km": 7.44,
+        "ele": 1330
+      },
+      {
+        "km": 7.56,
+        "ele": 1286
+      },
+      {
+        "km": 7.67,
+        "ele": 1330
+      },
+      {
+        "km": 7.79,
+        "ele": 1333
+      },
+      {
+        "km": 7.91,
+        "ele": 1309
+      },
+      {
+        "km": 8.04,
+        "ele": 1289
+      },
+      {
+        "km": 8.18,
+        "ele": 1248
+      },
+      {
+        "km": 8.29,
+        "ele": 1235
+      },
+      {
+        "km": 8.41,
+        "ele": 1215
+      },
+      {
+        "km": 8.53,
+        "ele": 1202
+      },
+      {
+        "km": 8.66,
+        "ele": 1168
+      },
+      {
+        "km": 8.81,
+        "ele": 1139
+      },
+      {
+        "km": 8.95,
+        "ele": 1089
+      },
+      {
+        "km": 9.09,
+        "ele": 1057
+      },
+      {
+        "km": 9.21,
+        "ele": 1035
+      },
+      {
+        "km": 9.34,
+        "ele": 994
+      },
+      {
+        "km": 9.49,
+        "ele": 980
+      },
+      {
+        "km": 9.62,
+        "ele": 953
+      },
+      {
+        "km": 9.79,
+        "ele": 947
+      },
+      {
+        "km": 9.92,
+        "ele": 892
+      },
+      {
+        "km": 10.04,
+        "ele": 852
+      },
+      {
+        "km": 10.18,
+        "ele": 816
+      },
+      {
+        "km": 10.3,
+        "ele": 780
+      },
+      {
+        "km": 10.42,
+        "ele": 765
+      },
+      {
+        "km": 10.53,
+        "ele": 745
+      },
+      {
+        "km": 10.64,
+        "ele": 700
+      },
+      {
+        "km": 10.75,
+        "ele": 683
+      },
+      {
+        "km": 10.89,
+        "ele": 659
+      },
+      {
+        "km": 11,
+        "ele": 653
+      },
+      {
+        "km": 11.15,
+        "ele": 640
+      },
+      {
+        "km": 11.28,
+        "ele": 635
+      },
+      {
+        "km": 11.4,
+        "ele": 629
+      },
+      {
+        "km": 11.57,
+        "ele": 591
+      },
+      {
+        "km": 11.71,
+        "ele": 579
+      },
+      {
+        "km": 11.94,
+        "ele": 564
+      },
+      {
+        "km": 12.08,
+        "ele": 553
+      },
+      {
+        "km": 12.21,
+        "ele": 543
+      },
+      {
+        "km": 12.35,
+        "ele": 517
+      },
+      {
+        "km": 12.47,
+        "ele": 482
+      },
+      {
+        "km": 12.6,
+        "ele": 419
+      },
+      {
+        "km": 12.74,
+        "ele": 363
+      },
+      {
+        "km": 12.87,
+        "ele": 331
+      },
+      {
+        "km": 12.98,
+        "ele": 350
+      },
+      {
+        "km": 13.11,
+        "ele": 275
+      },
+      {
+        "km": 13.21,
+        "ele": 231
+      },
+      {
+        "km": 13.36,
+        "ele": 229
+      },
+      {
+        "km": 13.49,
+        "ele": 191
+      },
+      {
+        "km": 13.65,
+        "ele": 188
+      },
+      {
+        "km": 13.77,
+        "ele": 140
+      },
+      {
+        "km": 13.93,
+        "ele": 131
+      },
+      {
+        "km": 14.04,
+        "ele": 124
+      },
+      {
+        "km": 14.16,
+        "ele": 114
+      },
+      {
+        "km": 14.29,
+        "ele": 93
+      },
+      {
+        "km": 14.46,
+        "ele": 63
+      },
+      {
+        "km": 14.68,
+        "ele": 32
+      },
+      {
+        "km": 14.92,
+        "ele": 18
+      },
+      {
+        "km": 15.11,
+        "ele": 18
+      }
+    ],
+    "source": "Route: OpenStreetMap contributors (ODbL), via Waymarked Trails. Heights: Open-Meteo (Copernicus DEM)."
+  }
+}
